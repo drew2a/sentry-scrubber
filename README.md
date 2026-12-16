@@ -1,5 +1,7 @@
 # Sentry Scrubber
 
+[![PyPI Downloads](https://static.pepy.tech/badge/sentry-scrubber)](https://pepy.tech/projects/sentry-scrubber)
+
 A lightweight Python library designed to protect sensitive information in Sentry events.
 
 ## Introduction
